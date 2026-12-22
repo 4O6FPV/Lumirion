@@ -225,6 +225,11 @@ Lumirion/
 - **Recorded bag data** — that's the rig's output, not the software.
 - **Vendor CAD models** (lidar, Pi, motor) — only the printed parts are published.
 
+## Support this project
+
+If Lumirion is useful to you, you can [leave a tip on Ko-fi](https://ko-fi.com/subterraneansystems).
+Tips go toward parts and prototypes.
+
 ## License
 
 Two licenses, split by folder:
