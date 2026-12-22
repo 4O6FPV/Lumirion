@@ -1,5 +1,11 @@
 # Lumirion
 
+> [!NOTE]
+> **Coming next: Lumirion Lite.** I'm working on a smaller, lower-cost scanner kit and would like your
+> input on what goes in it and what it should cost. It's still in development and this isn't a preorder.
+>
+> **[Take the Lumirion Lite survey](https://tally.so/r/PR0EVe?source=github)**
+
 **A DIY terrestrial laser scanner built around a Hesai Pandar 40P.**
 
 Lumirion is a tripod-mounted 3D scanner you can build yourself. A Raspberry Pi 5 turns a Hesai
